@@ -1,4 +1,6 @@
-<?php declare(strict_types=1);
+<?php
+
+declare(strict_types=1);
 
 namespace Horat1us\Yii\DI;
 
@@ -49,7 +51,7 @@ class Bootstrap extends base\BaseObject implements base\BootstrapInterface
         if ($invalidDependencies) {
             throw new base\InvalidConfigException(
                 "Definitions " . implode(", ", array_keys($invalidDependencies))
-                . " is not supported by " . static::class
+                . " is not supported by " . static::class,
             );
         }
     }
