@@ -39,7 +39,7 @@ class BootstrapTest extends TestCase
 
         $this->expectException(base\InvalidConfigException::class);
         $this->expectExceptionMessage(
-            "Definitions invalidDependencyClass is not supported by " . get_class($bootstrap)
+            "Definitions invalidDependencyClass is not supported by " . get_class($bootstrap),
         );
 
         $bootstrap->init();
@@ -58,7 +58,7 @@ class BootstrapTest extends TestCase
 
         $this->expectException(base\InvalidConfigException::class);
         $this->expectExceptionMessage(
-            "Definitions invalidSingletonClass is not supported by " . get_class($bootstrap)
+            "Definitions invalidSingletonClass is not supported by " . get_class($bootstrap),
         );
 
         $bootstrap->init();

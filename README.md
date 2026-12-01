@@ -1,6 +1,9 @@
 # Yii2 Dependency Intection Bootstraping
+[![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-di-bootstrap/version)](https://packagist.org/packages/horat1us/yii2-di-bootstrap)
+[![Total Downloads](https://poser.pugx.org/horat1us/yii2-di-bootstrap/downloads)](https://packagist.org/packages/horat1us/yii2-di-bootstrap)
 [![Test & Lint](https://github.com/horat1us-oss/yii2-di-bootstrap/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-di-bootstrap/actions/workflows/php.yml)
-[![codecov](https://codecov.io/gh/Horat1us/yii2-di-bootstrap/branch/master/graph/badge.svg)](https://codecov.io/gh/Horat1us/yii2-di-bootstrap)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-di-bootstrap/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-di-bootstrap)
+[![License](https://poser.pugx.org/horat1us/yii2-di-bootstrap/license)](https://packagist.org/packages/horat1us/yii2-di-bootstrap)
 
 This package provides abstract bootstrap for Yii2 dependency injection container.
 It have to be extended in packages with specifying available for configuration dependencies.
